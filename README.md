@@ -1,4 +1,4 @@
-# 3D Login & Sign Up — NexusAuth
+# 3D Login & Sign Up 
 
 A glassmorphism-style authentication UI with a **3D flip card**: one face for **Sign in**, the other for **Create account**. Built with plain HTML, CSS, and JavaScript—no framework required.
 
